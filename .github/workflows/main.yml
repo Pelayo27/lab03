@@ -23,7 +23,7 @@ jobs:
     # Ejecutar tests con métricas
     - name: Tests y Métricas
       run: |
-        pytest converage/tests/ --cov=src --cov-report=term -v
+        pytest coverage/tests/ --cov=src --cov-report=term -v
     
     # Subir reporte HTML
     - name: Guardar reporte
