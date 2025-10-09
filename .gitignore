@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+# Testing
+.pytest_cache/
+.tox/
+htmlcov/
+.coverage
+coverage.*
+# Métricas
+metrics.json
+metrics-history/
+build_metrics.json
+tests/__pycache__/
+
+# Entornos
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*~
+# Logs y temporales
+*.log
+*.tmp
+.cache/
+
+# Secretos
+.env
+*.key
+secrets.*

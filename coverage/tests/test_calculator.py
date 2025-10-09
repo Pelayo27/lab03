@@ -20,11 +20,13 @@ class TestCalculator:
     def test_restar(self):
         assert self.calc.restar(5, 3) == 2
         assert self.calc.restar(0, 5) == -5
+        assert self.calc.restar(10, 10) == 0
 
     #Test división normal
     def test_dividir(self):
         assert self.calc.dividir(10, 2) == 5
         assert self.calc.dividir(9, 3) == 3
+        assert self.calc.dividir(100, 10) == 10
 
     #Test división por cero - debe lanzar excepción
     def test_dividir_por_cero(self):
@@ -35,8 +37,14 @@ class TestCalculator:
     def test_multiplicar(self):
         assert self.calc.multiplicar(3, 4) == 12
         assert self.calc.multiplicar(-2, 5) == -10
+        assert self.calc.multiplicar(100, 0) == 0
 
     # Test potencia con exponente positivo
     def test_potencia_positiva(self):
         assert self.calc.potencia(2, 3) == 8
         assert self.calc.potencia(5, 2) == 25
+
+ # Test potencia con exponente negativo
+    def test_potencia_negativo(self):
+        assert self.calc.potencia(2, -1) == 0.5
+        assert self.calc.potencia(10, -2) == 0.01
