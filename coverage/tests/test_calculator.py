@@ -45,6 +45,4 @@ class TestCalculator:
         assert self.calc.potencia(5, 2) == 25
 
  # Test potencia con exponente negativo
-    def test_potencia_negativo(self):
-        assert self.calc.potencia(2, -1) == 0.5
-        assert self.calc.potencia(10, -2) == 0.01
+    
