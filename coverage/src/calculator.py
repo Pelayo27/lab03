@@ -16,6 +16,7 @@ class Calculator:
     #Multiplica dos números
     def multiplicar(self, a, b):
         return a * b
+        
 
     # Calcula la potencia
     def potencia(self, base, exponente):
